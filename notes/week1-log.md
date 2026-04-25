@@ -44,7 +44,7 @@
 - cat -n filename → view with line numbers
 
 
-## Day 3 - April 26, 206 -File Viewing & Searching
+## Day 3 - April 26, 2026 -File Viewing & Searching
 
 - cat filename → view full file
 - cat -n filename → view with line numbers
@@ -61,3 +61,28 @@
 - wc -w → count words
 - find . -name "*.txt" → find files by name
 - find . -type d → find only directories
+
+
+## Day 4 - April 27, -File Permissions
+
+### Permission Structure
+- Format: -rwxrwxrwx (type, owner, group, others)
+- r = read = 4
+- w = write = 2
+- x = execute = 1
+- - = no permission = 0
+
+### Commands
+- chmod 755 file → rwxr-xr-x
+- chmod 644 file → rw-r--r--
+- chmod 777 file → full access everyone
+- chmod 600 file → owner only
+- chmod +x file → add execute permission
+- chown user file → change file owner
+- chgrp group file → change file group
+
+### Common Permission Sets
+- 755 → scripts and programs
+- 644 → normal files
+- 600 → private/sensitive files
+- 777 → avoid in production!
