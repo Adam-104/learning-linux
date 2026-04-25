@@ -1,0 +1,7 @@
+Hello Linux world
+I am learning linux
+learning linux is good
+linux is powerful
+grep is amazing
+linux commands are fun
+I love the terminal

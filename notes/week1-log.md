@@ -1,4 +1,4 @@
-## Day 1 - April 24, 2026 - Phase 1:  Navigation
+## Day 1 - April 24, 2026 -Navigation
 
 ### Commands Learned
 - passwd → change user password
@@ -28,7 +28,7 @@
 - /bin = system commands
 - /tmp = temporary files
 
-## Day 2 - April 25, 2026 - Phase 1: File Operations
+## Day 2 - April 25, 2026 -File Operations
 
 - touch filename → create empty file
 - touch f1 f2 f3 → create multiple files
@@ -42,3 +42,22 @@
 - rm -r folder → delete folder
 - cat filename → view file content
 - cat -n filename → view with line numbers
+
+
+## Day 3 - April 26, 206 -File Viewing & Searching
+
+- cat filename → view full file
+- cat -n filename → view with line numbers
+- less filename → scrollable view (q to quit)
+- head -n 5 filename → first 5 lines
+- tail -n 5 filename → last 5 lines
+- tail -f filename → live file monitoring
+- grep "word" file → search word in file
+- grep -i → case insensitive
+- grep -n → show line numbers
+- grep -r → search in all files in folder
+- grep -v → lines without the word
+- wc -l → count lines
+- wc -w → count words
+- find . -name "*.txt" → find files by name
+- find . -type d → find only directories
