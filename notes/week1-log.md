@@ -124,3 +124,37 @@
 - su username → switch user
 - sudo su → become root
 - exit → go back to previous user
+
+
+## Day 6 - Process Management
+
+### What is a process?
+- Every running program is a process
+- Each has PID (Process ID)
+- PPID = Parent Process ID
+
+### Commands
+- ps → show current processes
+- ps aux → show ALL processes
+- ps aux | grep name → find process
+- top → live process monitor
+- htop → better live monitor
+- kill PID → stop process politely
+- kill -9 PID → force stop process
+- killall name → kill by name
+
+### Background/Foreground
+- command & → run in background
+- jobs → list background jobs
+- fg → bring to foreground
+- Ctrl+Z → pause process
+- Ctrl+C → stop process
+
+### Kill Signals
+- 15 (SIGTERM) → polite stop
+- 9 (SIGKILL) → force stop
+- 1 (SIGHUP) → restart
+
+### Priority
+- nice -n 10 command → lower priority
+- Range: -20 (highest) to 19 (lowest)
