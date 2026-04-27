@@ -1,4 +1,6 @@
-## Day 1 - April 24, 2026 -Navigation
+#from from the date April 24, 2026
+
+## Day 1 -Navigation
 
 ### Commands Learned
 - passwd → change user password
@@ -28,7 +30,7 @@
 - /bin = system commands
 - /tmp = temporary files
 
-## Day 2 - April 25, 2026 -File Operations
+## Day 2 -File Operations
 
 - touch filename → create empty file
 - touch f1 f2 f3 → create multiple files
@@ -44,7 +46,7 @@
 - cat -n filename → view with line numbers
 
 
-## Day 3 - April 26, 2026 -File Viewing & Searching
+## Day 3 -File Viewing & Searching
 
 - cat filename → view full file
 - cat -n filename → view with line numbers
@@ -63,7 +65,7 @@
 - find . -type d → find only directories
 
 
-## Day 4 - April 27, -File Permissions
+## Day 4 -File Permissions
 
 ### Permission Structure
 - Format: -rwxrwxrwx (type, owner, group, others)
@@ -86,3 +88,39 @@
 - 644 → normal files
 - 600 → private/sensitive files
 - 777 → avoid in production!
+
+
+## Day 5 - Users & Groups
+
+### User Types
+- root → superuser (can do everything)
+- system users → created by software
+- regular users → normal users like kali
+
+### Commands
+- whoami → show current username
+- id → show uid, gid and groups
+- who → show logged in users
+- w → logged in users + activity
+- last → login history
+
+### User Management
+- sudo useradd -m username → create user with home folder
+- sudo passwd username → set user password
+- sudo userdel -r username → delete user + home folder
+- sudo usermod -aG group user → add user to group
+
+### Group Management
+- sudo groupadd groupname → create group
+- sudo groupdel groupname → delete group
+- groups → show my groups
+
+### Important Files
+- /etc/passwd → all users
+- /etc/group → all groups
+- /etc/shadow → encrypted passwords
+
+### Switch Users
+- su username → switch user
+- sudo su → become root
+- exit → go back to previous user
